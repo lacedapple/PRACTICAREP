@@ -1,0 +1,11 @@
+C:\Users\ethel\OneDrive\Escritorio\PRACTICA VS\Libreria\bin\Debug\net9.0\Libreria.deps.json
+C:\Users\ethel\OneDrive\Escritorio\PRACTICA VS\Libreria\bin\Debug\net9.0\Libreria.dll
+C:\Users\ethel\OneDrive\Escritorio\PRACTICA VS\Libreria\bin\Debug\net9.0\Libreria.pdb
+C:\Users\ethel\OneDrive\Escritorio\PRACTICA VS\Libreria\obj\Debug\net9.0\Libreria.GeneratedMSBuildEditorConfig.editorconfig
+C:\Users\ethel\OneDrive\Escritorio\PRACTICA VS\Libreria\obj\Debug\net9.0\Libreria.AssemblyInfoInputs.cache
+C:\Users\ethel\OneDrive\Escritorio\PRACTICA VS\Libreria\obj\Debug\net9.0\Libreria.AssemblyInfo.cs
+C:\Users\ethel\OneDrive\Escritorio\PRACTICA VS\Libreria\obj\Debug\net9.0\Libreria.csproj.CoreCompileInputs.cache
+C:\Users\ethel\OneDrive\Escritorio\PRACTICA VS\Libreria\obj\Debug\net9.0\Libreria.dll
+C:\Users\ethel\OneDrive\Escritorio\PRACTICA VS\Libreria\obj\Debug\net9.0\refint\Libreria.dll
+C:\Users\ethel\OneDrive\Escritorio\PRACTICA VS\Libreria\obj\Debug\net9.0\Libreria.pdb
+C:\Users\ethel\OneDrive\Escritorio\PRACTICA VS\Libreria\obj\Debug\net9.0\ref\Libreria.dll
